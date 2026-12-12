@@ -271,13 +271,6 @@ Este proyecto es de código abierto bajo la licencia MIT.
 
 ---
 
-## 👤 Autor
-
-**Jeiker M19**
-
-- GitHub: [@JeikerM19](https://github.com/JeikerM19)
-
----
 
 ## 📝 Notas Adicionales
 
